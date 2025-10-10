@@ -1,0 +1,63 @@
+# Build output directories
+build/
+buildroot/output/
+plutosdr-fw/build/
+plutosdr-fw/linux/
+plutosdr-fw/u-boot-xlnx/
+plutosdr-fw/build_sdimg/
+
+# Downloaded toolchain
+toolchains/
+~/toolchains/
+
+# Temporary and log files
+*.tmp
+*.log
+*.swp
+*.swo
+*~
+
+# Archive and binary files (do not commit firmware binaries)
+*.dfu
+*.frm
+*.itb
+*.zip
+*.tar.gz
+*.bin
+*.elf
+*.bit
+*.xsa
+*.md5
+
+# SDK and Vivado artifacts (not needed if using prebuilt system_top.xsa)
+sdk/
+system_top.hdf
+system_top.bit
+system_top.xsa
+
+# Legal info and licenses (auto-generated)
+legal-info-v*.tar.gz
+
+# RootFS and images
+rootfs.cpio*
+zImage
+uImage
+boot.vfat
+vfat.img
+
+# Environment files
+uboot-env.bin
+uboot-env.dfu
+uboot-env.txt
+
+# Git patches and clones
+antsdr-fw-patch/
+plutosdr-fw/
+
+# WSL / Linux temp
+.DS_Store
+Thumbs.db
+
+# Editor backups
+*.bak
+\#*\#
