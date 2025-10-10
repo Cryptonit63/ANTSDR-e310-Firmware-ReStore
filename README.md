@@ -38,8 +38,8 @@
    Оба светодиода должны загореться зелёным.
    Выполните в WSL:
 
-       sudo dfu-util -D ant.dfu
-       sudo dfu-util -D uboot-env.dfu
+    sudo dfu-util -D ant.dfu
+    sudo dfu-util -D uboot-env.dfu
 
 💡 Отключите и снова подключите устройство — оно загрузится с новой прошивкой.
    
